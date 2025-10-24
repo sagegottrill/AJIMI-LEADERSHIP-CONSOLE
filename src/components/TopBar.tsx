@@ -55,7 +55,7 @@ export default function TopBar({ profileImage, onToggleSidebar }: TopBarProps) {
 
         <div className="flex items-center gap-3 pl-4 border-l border-gray-200">
           <img 
-            src={profileImage} 
+            src="/1.jpeg" 
             alt="Engr. Ajimi" 
             className="w-10 h-10 rounded-full object-cover border-2 border-emerald-600 shadow-md hover:scale-110 transition-transform cursor-pointer" 
           />
